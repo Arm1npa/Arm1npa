@@ -1,6 +1,9 @@
-# 💫 About Me :
-I am a results-driven developer with strong expertise in backend development, smart contract engineering, and artificial intelligence applications.  <br>My skill set spans from building scalable APIs with Python and Django, to developing intelligent machine learning systems, to crafting secure and efficient smart contracts on Ethereum.<br><br>Beyond my technical abilities, I take pride in being highly **responsible**, **hardworking**, and **solution-oriented**.  <br>I approach every project with a strong sense of ownership, consistently delivering clean, high-quality, well-documented code.  <br>I enjoy solving complex problems, continuously learning, and pushing my skills to the next level.
-
+# 💫 About Me
+I'm **Armin** (`Arm1npa`), a full-stack, AI, and automation developer building practical software with **Python** and **TypeScript**.  <br>My work spans scalable backends and APIs (**Django / DRF**, **Node.js / Express**), modern web apps (**React**, **Vite**, **Tailwind CSS**, **Supabase**), applied **AI / ML & computer vision** (**TensorFlow**, **scikit-learn**, **OpenCV**), **AI-agent & workflow automation** (including trading and data tooling), **browser extensions**, **Electron desktop apps**, and **Ethereum / Solidity** smart contracts.<br><br>
+- 🔭 **Focus:** End-to-end product engineering, AI-assisted automation, and interactive data-driven web apps
+- 🧠 **Core Stack:** Python, TypeScript, JavaScript, React, Django, Node.js, SQL/NoSQL, and Solidity
+- 🛠️ **Mindset:** **Responsible**, **hardworking**, and **solution-oriented** — taking full ownership from architecture to clean, maintainable code
+- ⚡ **Beyond code:** Continuously exploring new tools, simulations, and ways to turn complex problems into simple, reliable products
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/arminpa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Arm1natorp82@gmail.com) 
