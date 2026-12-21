@@ -10,7 +10,7 @@ I am a results-driven developer with strong expertise in backend development, sm
 
 ### 📊 GitHub Stats
 ![](https://github-readme-stats-arm1npa.vercel.app/api?username=Arm1npa&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Arm1npa&theme=github_dark&hide_border=false)<br/>
+![](https://streak-stats.demolab.com/?user=Arm1npa&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats-arm1npa.vercel.app/api/top-langs/?username=Arm1npa&theme=github_dark&hide_border=false&layout=compact)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
